@@ -6,7 +6,6 @@
 - **APT**
 - **Pacman**
 - **DNF**
-- **APK**
 - **XBPS**
 - **Zypper**
 
