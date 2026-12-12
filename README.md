@@ -3,10 +3,10 @@
 
 ## Supported Package Managers
 
-- *APT*
-- *Pacman*
-- *DNF*
-- *APK*
-- *XBPS*
-- *Zypper*
+- **APT**
+- **Pacman**
+- **DNF**
+- **APK**
+- **XBPS**
+- **Zypper**
 
