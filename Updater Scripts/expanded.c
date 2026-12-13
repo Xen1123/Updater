@@ -3,7 +3,7 @@
 #include <time.h>
 
 int main(void) {
-    struct timespec, ts = {
+    struct timespec ts = {
         .tv_sec = 0,
         .tv_nsec = 500000000
     };
@@ -24,7 +24,7 @@ int main(void) {
                     system("sudo nala full-upgrade");
                     return 0;
                 } else {
-                    system("sudo apt upgrade && sudo apt update");
+                    system("sudo apt update && sudo apt upgrade");
                 }
             } else {
                 // pass
