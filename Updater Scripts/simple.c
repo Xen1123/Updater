@@ -17,10 +17,10 @@ int main(void) {
                     system("sudo nala full-upgrade");
                     return 0;
                 } else {
-                    system("sudo apt upgrade && sudo apt update");
+                    system("sudo apt update && sudo apt upgrade");
                 }
             } else {
-                /* pass */
+                // pass
             }
             if (pacResult == 0) {
                 if (yayResult == 0) {
@@ -31,7 +31,7 @@ int main(void) {
                     system("sudo pacman -Syu");
                 }
             } else {
-                /* pass */
+                // pass
             }
             if (dnfResult == 0) {
                 system("sudo dnf upgrade");
@@ -42,8 +42,8 @@ int main(void) {
             }
             return 0;
     } else if (result == 1) {
-        system("clear");
-        system("echo 'You don't have sudo!'");
+        printf("\033[2J\033[H");
+        printf("You don't have sudo!");
     }
     return 0;
 }
